@@ -49,7 +49,7 @@ export default function Footer() {
           <ul>
             <li>Available Worldwide</li>
             <li><a href="mailto:soulmirrorbyjanvi@gmail.com">Email us</a></li>
-            <li><a href="/booking?urgent=whatsapp">Emergency consultation(<small className="footer-emergency-fee">₹299 extra</small>)</a></li>
+            <li><a href="https://wa.me/917228037246">WhatsApp: +91 72280 37246</a></li>
           </ul>
         </div>
       </div>
