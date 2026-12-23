@@ -65,10 +65,10 @@ export default function ServicesPage() {
             <div>
               <div className="eyebrow">Not sure where to start?</div>
               <h2 style={{ marginBottom: 6 }}>Let&apos;s find the right session for you.</h2>
-              <p>Need guidance urgently? Add an emergency consultation for a separate ₹299 fee after payment.</p>
+              <p>Have a question or need to get in touch? Call or WhatsApp Janvi directly.</p>
             </div>
             <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
-              <a href="/booking?urgent=whatsapp" className="btn btn-gold emergency-cta"><span>Emergency Contact</span><span>Pay ₹299 Extra</span></a>
+              <a href="https://wa.me/917228037246" className="btn btn-gold"><span>WhatsApp</span><span>+91 72280 37246</span></a>
             </div>
           </div>
         </Reveal>
